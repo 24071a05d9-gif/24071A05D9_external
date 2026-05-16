@@ -1,0 +1,13 @@
+<web-app>
+
+    <servlet>
+        <servlet-name>TourServlet</servlet-name>
+        <servlet-class>TourServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>TourServlet</servlet-name>
+        <url-pattern>/tour</url-pattern>
+    </servlet-mapping>
+
+</web-app>
